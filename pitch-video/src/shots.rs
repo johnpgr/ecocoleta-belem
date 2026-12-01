@@ -700,13 +700,11 @@ pub fn s21_invitation<'a>(frame: &mut Frame, ctx: &FFramesContext<'a, '_>) -> Sv
     let t = frame.seconds();
     let address = tween(frame, &EASE_OUT, 2.0, 0.0, 1.0);
     let address_rise = tween(frame, &EASE_OUT, 2.0, 20.0, 0.0);
-    let pending = pending_label(frame, ctx, "P9 · endereço do repositório", 160.0, 80.0, 1.0);
     fframes::svgr!(<g>
         <rect x="0" y="0" width="1920" height="1080" fill={GREEN_800} />
         {drifting_grid(t)}
         {brand_lockup(frame, ctx, 560.0, 0.4, 200.0)}
-        <text x="960" y={720.0 + address_rise} text-anchor="middle" font-family={TEXT} font-weight="500" font-size="48" fill={GREEN_200} opacity={address}>"github.com/[P9]"</text>
-        {pending}
+        <text x="960" y={720.0 + address_rise} text-anchor="middle" font-family={TEXT} font-weight="500" font-size="48" fill={GREEN_200} opacity={address}>"github.com/johnpgr/ecocoleta-belem"</text>
     </g>)
 }
 

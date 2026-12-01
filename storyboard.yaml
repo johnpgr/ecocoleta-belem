@@ -381,11 +381,11 @@ scenes:
       do repositório no GitHub logo abaixo.
     narration: "O código do EcoColeta Belém está no GitHub. Teste e conte para a gente o que faltou no seu bairro."
     animation: "Pino repete a queda da s05, mais curta; endereço aparece no quadro 60."
-    on_screen_text: ["EcoColeta Belém", "[P9 — endereço do repositório]"]
+    on_screen_text: ["EcoColeta Belém", "github.com/johnpgr/ecocoleta-belem"]
     music: { track: "[P8]", volume: 0.3, duck: true }
     sfx: []
     transition_to_next: hard-cut
-    pending: [P9]
+    pending: []
 
   - id: s22-creditos
     block: 5-encerramento

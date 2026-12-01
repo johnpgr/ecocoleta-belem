@@ -244,7 +244,7 @@ Cada pendência aponta as cenas que muda. Preencha a resposta e eu atualizo `sto
 | P6 | Nomes e papéis da equipe. | s22, `creditos.md` | Vazio. | |
 | P7 | Voz: gravação própria ou voz sintética (por exemplo, Piper, local e gratuito)? | s22, `ai-log.md`, todo o tempo do vídeo | Indefinido. A voz gravada define a duração final de cada cena. | |
 | P8 | Música de fundo e efeitos: a equipe tem uma faixa? Se não, posso buscar uma faixa CC0 (o download precisa de autorização). | todas as cenas, créditos | Indefinido. | |
-| P9 | Qual é o endereço do repositório no GitHub? A pasta atual não é um repositório git. | s21, entrega | Vazio. | |
+| P9 | Qual é o endereço do repositório no GitHub? A pasta atual não é um repositório git. | s21, entrega | Vazio. | Repositório criado em 01/12/2026: github.com/johnpgr/ecocoleta-belem (privado). Se continuar privado, o professor precisa ser adicionado como colaborador, e a fala da s21 ("Teste e conte para a gente") não vale para a turma. |
 | P10 | Gravação de tela: quem grava, em 1920×1080, com zoom do navegador em 100% e a ordem de cliques das cenas s09–s14? Qual usuário de teste aparece? | s09–s14 | Pendente. Neste PC o app não roda como está: o `.venv` é de Windows e o Node não está instalado. | |
 | P11 | Que conhecimento da disciplina Sistemas Multimídia o projeto aplica (imagem, mapa, interface, vídeo…)? | s15 | Só a parte técnica (React, Leaflet, Django) está no texto. | |
 | P12 | O rodapé do app diz "© 2024 Prefeitura Municipal de Belém" e "Sistema Municipal…". Vamos trocar por "Protótipo acadêmico — UNAMA" antes de gravar? | s09–s14 | Recomendo trocar: o vídeo não pode dar a entender que o app é oficial da prefeitura. | |

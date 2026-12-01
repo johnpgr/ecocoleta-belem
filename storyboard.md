@@ -49,5 +49,5 @@ Total: 240s · 7200 quadros · 1920x1080 · 30 fps
 
 | Cena | Início | Duração | Imagem | Fala | Texto na tela | Pendências |
 |---|---|---|---|---|---|---|
-| `s21-convite` | 3:40 | 10s (300 q) | Fundo verde-escuro da s05, pino e nome "EcoColeta Belém" no centro, endereço do repositório no GitHub logo abaixo. | O código do EcoColeta Belém está no GitHub. Teste e conte para a gente o que faltou no seu bairro. | EcoColeta Belém<br>[P9 — endereço do repositório] | P9 |
+| `s21-convite` | 3:40 | 10s (300 q) | Fundo verde-escuro da s05, pino e nome "EcoColeta Belém" no centro, endereço do repositório no GitHub logo abaixo. | O código do EcoColeta Belém está no GitHub. Teste e conte para a gente o que faltou no seu bairro. | EcoColeta Belém<br>github.com/johnpgr/ecocoleta-belem | — |
 | `s22-creditos` | 3:50 | 10s (300 q) | Créditos em duas colunas: equipe (P6) à esquerda; disciplina, professor, voz (P7), música (P8) e "Uso de IA: ver declaração no repositório" à direita. | Projeto da disciplina Sistemas Multimídia, da UNAMA, com o professor Rodrigo Medeiros Costa. | [P6 — nomes da equipe]<br>Sistemas Multimídia · UNAMA<br>Prof. Rodrigo Medeiros Costa<br>Voz: [P7]<br>Música: [P8]<br>Uso de IA: declaração no repositório | P6, P7, P8 |
