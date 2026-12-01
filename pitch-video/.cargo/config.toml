@@ -1,0 +1,5 @@
+[env]
+# The prebuilt FFmpeg from rust-ffmpeg-sys links x264 API 163; Fedora (RPM Fusion)
+# ships x264 API 165, so link fails on x264_encoder_open_163. Compile FFmpeg from
+# source against the system x264 instead.
+FFMPEG_FORCE_BUILD = "1"

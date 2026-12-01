@@ -1,0 +1,54 @@
+[
+  {
+    "model": "api.pontocoleta",
+    "pk": 1,
+    "fields": {
+      "nome": "Praça da República",
+      "localizacao": "centro",
+      "latitude": -1.4558,
+      "longitude": -48.4902,
+      "horarios": "Segunda, Quarta, Sexta 06:00 - 12:00",
+      "descricao": "Centro - Praça da República\r\ntipo:  comum,",
+      "created_at": "2025-10-16T08:24:35.463283"
+    }
+  },
+  {
+    "model": "api.pontocoleta",
+    "pk": 2,
+    "fields": {
+      "nome": "Praça Batista Campos",
+      "localizacao": "Nazaré",
+      "latitude": -1.452,
+      "longitude": -48.4889,
+      "horarios": "Terça, Quinta  07:00 - 11:00",
+      "descricao": "Tipo: Reciclável",
+      "created_at": "2025-10-16T09:46:08.448559"
+    }
+  },
+  {
+    "model": "api.pontocoleta",
+    "pk": 3,
+    "fields": {
+      "nome": "Av. Nazaré",
+      "localizacao": "Batista Campos",
+      "latitude": -1.4489,
+      "longitude": -48.4856,
+      "horarios": "Terça, Quinta, Sábado  05:30 - 11:30",
+      "descricao": "Tipo: Comum",
+      "created_at": "2025-10-16T09:47:22.644033"
+    }
+  },
+  {
+    "model": "api.pontocoleta",
+    "pk": 4,
+    "fields": {
+      "nome": "Estação das Docas",
+      "localizacao": "Reduto",
+      "latitude": -1.4601,
+      "longitude": -48.4931,
+      "horarios": "Segunda, Quarta  06:30 - 10:30",
+      "descricao": "Tipo: Orgânico",
+      "created_at": "2025-10-16T09:48:32.286453"
+    }
+  }
+]

@@ -1,0 +1,32 @@
+# EcoColeta - versão preparada
+
+## Como executar no Windows
+
+1. Instale Python 3 e Node.js.
+2. Extraia este ZIP.
+3. Entre na pasta principal.
+4. Dê dois cliques em `iniciar.bat`.
+5. Na primeira execução, o script cria `.venv`, instala as dependências,
+   executa as migrações e instala as dependências do frontend.
+6. O navegador será aberto em http://localhost:5173/
+
+## Execução manual
+
+Backend:
+```bat
+.venv\Scripts\activate
+cd backend
+python manage.py migrate
+python manage.py loaddata pontos_coleta
+python manage.py runserver
+```
+
+Frontend, em outro terminal:
+```bat
+cd frontend
+npm install
+npm run dev
+```
+
+O `node_modules` não é incluído no pacote para evitar dependências
+incompatíveis com o sistema operacional.

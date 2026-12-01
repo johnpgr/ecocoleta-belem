@@ -1,0 +1,404 @@
+# Storyboard do pitch do EcoColeta Belém — versão 1.1 (rascunho, revisão completa nem-parece-ia).
+# Durações planejadas. A duração final de cada cena sai da faixa de voz gravada.
+# Marcações [Pn] apontam pendências listadas em roteiro-locucao.md, seção "Pendências".
+# frames = segundos × 30. A soma das cenas deve dar meta.total_frames.
+
+meta:
+  title: "EcoColeta Belém — pitch da 2ª avaliação de Sistemas Multimídia"
+  duration: "240s"
+  type: explainer
+  resolution: 1920x1080
+  fps: 30
+  audience: "Professor Rodrigo Medeiros Costa e turma de Sistemas Multimídia (UNAMA); por extensão, moradores de Belém [P2]"
+  tone: "próximo, calmo, concreto, sem tom de propaganda"
+  total_frames: 7200
+  language: pt-BR
+  version: 1.1
+  status: "rascunho — aguarda respostas P1 a P13"
+
+scenes:
+  # ── Bloco 1 · 0:00–0:40 · Situação que motivou o projeto ────────────────
+  - id: s01-gancho
+    block: 1-motivacao
+    start: "0:00"
+    duration: "8s"
+    frames: 240
+    visual: >-
+      Ilustração vetorial de uma rua residencial de Belém ao amanhecer: calçada,
+      portão, poste e mangueira em traço simples. Um saco de lixo verde aparece
+      no portão. No canto superior, um relógio-sol percorre um arco.
+    narration: "Quem mora em Belém nem sempre sabe quando a coleta passa na sua rua."
+    animation: >-
+      Traço da rua desenhado da esquerda para a direita (quadros 0–45). Saco
+      surge com mola no quadro 60. O sol começa o arco no quadro 90 e segue até
+      o fim da cena.
+    on_screen_text: []
+    music: { track: "[P8]", volume: 0.15, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: [P1]
+
+  - id: s02-problema-horario
+    block: 1-motivacao
+    start: "0:08"
+    duration: "12s"
+    frames: 360
+    visual: >-
+      Mesma rua. O sol avança rápido, as horas passam no relógio, o saco continua
+      na calçada. Depois, corte para o saco de volta dentro de casa, ao lado da porta,
+      com o dia seguinte marcado no calendário.
+    narration: "Aí o saco vai para a calçada cedo demais e passa horas ali. Ou o saco fica mais um dia dentro de casa."
+    animation: >-
+      Sol acelera do quadro 0 ao 150; o saco balança de leve a cada hora que
+      passa. Quadro 200: corte seco para o interior; folha do calendário vira no
+      quadro 260.
+    on_screen_text: []
+    music: { track: "[P8]", volume: 0.15, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: [P1]
+
+  - id: s03-problema-descarte
+    block: 1-motivacao
+    start: "0:20"
+    duration: "10s"
+    frames: 300
+    visual: >-
+      Sobre uma mesa, três objetos em traço: uma pilha, uma lâmpada e uma garrafa
+      de óleo de cozinha. Um ponto de interrogação verde desenha-se sobre eles.
+    narration: "Com pilha, lâmpada e óleo de cozinha, a dúvida aumenta. Onde entregar isso sem jogar no lixo comum?"
+    animation: >-
+      Objetos entram em sequência, um a cada 4 quadros de atraso (escalonamento
+      de 120 ms). Interrogação desenhada pelo traço entre os quadros 150 e 210.
+    on_screen_text: []
+    music: { track: "[P8]", volume: 0.15, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: [P1]
+
+  - id: s04-quem-enfrenta
+    block: 1-motivacao
+    start: "0:30"
+    duration: "10s"
+    frames: 300
+    visual: >-
+      [P1/P2] Depende da situação real. Proposta: a rua da s01 se repete em
+      três janelas lado a lado, uma para cada tipo de morador citado em P2.
+    narration: "[P1 + P2 — SUBSTITUIR: uma ou duas frases, até vinte e duas palavras, sobre o que aconteceu com a equipe e quem mais passa por isso]"
+    animation: "Janelas acendem da esquerda para a direita, uma por frase da fala."
+    on_screen_text: []
+    music: { track: "[P8]", volume: 0.15, duck: true }
+    sfx: []
+    transition_to_next: cross-dissolve
+    pending: [P1, P2]
+
+  # ── Bloco 2 · 0:40–1:20 · Nome do projeto + animação da proposta ────────
+  - id: s05-nome
+    block: 2-proposta
+    start: "0:40"
+    duration: "6s"
+    frames: 180
+    visual: >-
+      Fundo verde-escuro (#166534, o mesmo do rodapé do app). Um pino de mapa no
+      estilo Leaflet cai no centro, e o nome "EcoColeta Belém" escreve-se ao lado.
+    narration: "Para quem tem essa dúvida, a gente criou [pausa] o EcoColeta Belém."
+    animation: >-
+      Silêncio de fala de ~0,8 s antes do nome. O pino cai com mola exatamente
+      quando a voz diz "EcoColeta"; o nome aparece letra a letra em 0,5 s.
+    on_screen_text: ["EcoColeta Belém"]
+    music: { track: "[P8]", volume: 0.25, duck: true }
+    sfx:
+      - { type: "toque curto de pino (madeira)", at: "3.2s", duration: "0.2s" }
+    transition_to_next: hard-cut
+    pending: [P8]
+
+  - id: s06-animacao-mapa
+    block: 2-proposta
+    start: "0:46"
+    duration: "12s"
+    frames: 360
+    visual: >-
+      Contorno estilizado de Belém com a orla da Baía do Guajará à esquerda. Quatro
+      pinos verdes caem nas posições reais dos pontos cadastrados (Praça da
+      República, Praça Batista Campos, Av. Nazaré, Estação das Docas). Um cursor
+      clica na Praça da República e abre um cartão no formato do popup do app,
+      com "Segunda, Quarta, Sexta · 06:00–12:00".
+    narration: "Ele mostra os pontos de coleta num mapa da cidade. Você clica num ponto e vê os dias, o horário e o tipo de resíduo."
+    animation: >-
+      Orla desenhada pelo traço (quadros 0–60). Pinos caem com mola, escalonados
+      em 90 ms, entre os quadros 60 e 110. Cursor entra no quadro 180, clica no
+      200; o cartão desdobra de baixo para cima até o quadro 220. Os outros
+      pinos perdem opacidade.
+    on_screen_text: ["Segunda, Quarta, Sexta · 06:00–12:00"]
+    music: { track: "[P8]", volume: 0.15, duck: true }
+    sfx:
+      - { type: "toque de pino ×4", at: "2.0s", duration: "0.4s" }
+    transition_to_next: hard-cut
+    pending: [P5]
+
+  - id: s07-animacao-dicas
+    block: 2-proposta
+    start: "0:58"
+    duration: "10s"
+    frames: 300
+    visual: >-
+      O cartão do ponto vira e mostra quatro lixeiras nas cores usadas na tela de
+      Dicas: azul (papel), verde (vidro), amarela (metal), vermelha (plástico).
+      Objetos caem na lixeira certa. Depois, uma pilha e uma garrafa de óleo
+      seguem uma linha pontilhada até um pino de entrega.
+    narration: "Na página Dicas, o morador aprende a separar papel, vidro, metal e plástico. E descobre onde entregar pilha e óleo."
+    animation: >-
+      Cartão gira no eixo Y (quadros 0–20). Cada objeto cai na sua lixeira quando
+      a voz diz o material. Linha pontilhada desenhada entre os quadros 210 e 280.
+    on_screen_text: []
+    music: { track: "[P8]", volume: 0.15, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: []
+
+  - id: s08-beneficio
+    block: 2-proposta
+    start: "1:08"
+    duration: "12s"
+    frames: 360
+    visual: >-
+      Volta a rua da s01. Uma faixa com os dias da semana aparece no alto; o dia
+      certo acende em verde. O saco sai de casa só nesse dia e o caminhão passa
+      logo depois. Em seguida, a garrafa reciclável entra numa lixeira.
+    narration: "Assim, o saco sai de casa no dia certo. E o reciclável chega ao lugar certo. Quem ganha é o morador, que confere antes de levar o saco para fora."
+    animation: >-
+      A rua da s01 volta igual, agora com a faixa de dias (elemento carregado do
+      bloco 1). Dia certo acende no quadro 40, saco sai no 70, caminhão cruza a
+      tela entre 110 e 170.
+    on_screen_text: ["dia certo", "lugar certo"]
+    music: { track: "[P8]", volume: 0.15, duck: true }
+    sfx: []
+    transition_to_next: cross-dissolve
+    pending: [P2]
+
+  # ── Bloco 3 · 1:20–2:50 · Demonstração no protótipo ─────────────────────
+  - id: s09-demo-mapa
+    block: 3-demonstracao
+    start: "1:20"
+    duration: "10s"
+    frames: 300
+    visual: >-
+      Gravação de tela real: navegador em http://localhost:5173/ com o mapa de
+      Belém e os quatro marcadores. Moldura de janela discreta.
+    narration: "Agora, o protótipo funcionando no computador. A tela inicial já abre no mapa de Belém, com os pontos marcados."
+    animation: "Gravação entra com leve zoom de 1,04 para 1,00 em 1 s."
+    on_screen_text: ["SIMULADO · pontos de teste cadastrados pela equipe"]
+    music: { track: "[P8]", volume: 0.12, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: [P5, P10, P12]
+
+  - id: s10-demo-detalhe
+    block: 3-demonstracao
+    start: "1:30"
+    duration: "12s"
+    frames: 360
+    visual: >-
+      Gravação: clique no marcador da Praça da República, popup com "Ver Detalhes",
+      página de detalhe com localização, latitude, longitude, horários e descrição.
+    narration: "Clico na Praça da República e abro os detalhes. A página diz quando a coleta passa: segunda, quarta e sexta, das seis ao meio-dia."
+    animation: "Zoom suave no cartão de detalhe quando a página carrega."
+    on_screen_text: ["SIMULADO · horário de exemplo [P5]", "Seg · Qua · Sex · 06:00–12:00"]
+    music: { track: "[P8]", volume: 0.12, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: [P5, P10]
+
+  - id: s11-demo-tipo
+    block: 3-demonstracao
+    start: "1:42"
+    duration: "10s"
+    frames: 300
+    visual: >-
+      Gravação: botão "Voltar para o Mapa", clique na Estação das Docas, detalhe
+      com "Tipo: Orgânico".
+    narration: "Volto ao mapa e abro a Estação das Docas. Lá, a coleta é de lixo orgânico."
+    animation: "Destaque em contorno verde sobre a linha \"Tipo: Orgânico\"."
+    on_screen_text: ["SIMULADO · dado de teste [P5]"]
+    music: { track: "[P8]", volume: 0.12, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: [P5, P10]
+
+  - id: s12-demo-dicas
+    block: 3-demonstracao
+    start: "1:52"
+    duration: "12s"
+    frames: 360
+    visual: >-
+      Gravação: menu "Dicas", aba "Dicas de Reciclagem" com os quatro cartões
+      coloridos (papel, vidro, metal, plástico).
+    narration: "Na página Dicas, cada material tem um cartão com sua cor. No papel, a dica é tirar fita adesiva e grampo."
+    animation: "Destaque no item \"Remova fitas adesivas e grampos\" quando a voz o cita."
+    on_screen_text: ["Conteúdo fixo no código [P5]"]
+    music: { track: "[P8]", volume: 0.12, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: [P5, P10]
+
+  - id: s13-demo-descarte
+    block: 3-demonstracao
+    start: "2:04"
+    duration: "10s"
+    frames: 300
+    visual: >-
+      Gravação: aba "Descarte Correto", bloco "Resíduos Perigosos" e lista de
+      pontos de entrega voluntária.
+    narration: "Resíduos perigosos têm uma lista à parte. Pilha e óleo usado não vão para o lixo comum. A tela diz onde entregar."
+    animation: "Destaque no bloco vermelho de resíduos perigosos."
+    on_screen_text: ["Conteúdo fixo no código [P5]"]
+    music: { track: "[P8]", volume: 0.12, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: [P5, P10]
+
+  - id: s14-demo-conta
+    block: 3-demonstracao
+    start: "2:14"
+    duration: "12s"
+    frames: 360
+    visual: >-
+      Gravação: tela "Cadastro" preenchida com um usuário de teste, mensagem de
+      sucesso, tela "Login", e o cabeçalho trocando "Login / Cadastro" por "Sair".
+    narration: "O morador pode criar uma conta e entrar com usuário e senha. O login usa token JWT, mas ainda não libera função extra."
+    animation: "Corte entre cadastro e login no fim da primeira frase."
+    on_screen_text: ["SIMULADO · usuário de teste", "Login ainda sem função extra"]
+    music: { track: "[P8]", volume: 0.12, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: [P10]
+
+  - id: s15-demo-tecnica
+    block: 3-demonstracao
+    start: "2:26"
+    duration: "12s"
+    frames: 360
+    visual: >-
+      Diagrama animado sobre a última imagem da gravação, que escurece: caixa
+      "React + Leaflet" (navegador) ligada por uma seta a "API Django REST", que
+      liga a "SQLite". Um token JWT percorre a seta no login.
+    narration: "No código, o React monta o mapa com a biblioteca Leaflet. Os dados vêm de uma API em Django. [P11 — até seis palavras sobre o conhecimento do curso]"
+    animation: >-
+      Caixas entram da esquerda para a direita, escalonadas em 100 ms, com a seta
+      desenhada pelo traço. Pacote de dados percorre a seta duas vezes.
+    on_screen_text: ["React + Leaflet", "API Django REST", "SQLite", "JWT"]
+    music: { track: "[P8]", volume: 0.12, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: [P11]
+
+  - id: s16-demo-simulado
+    block: 3-demonstracao
+    start: "2:38"
+    duration: "12s"
+    frames: 360
+    visual: >-
+      Os quatro pinos da animação voltam sobre fundo claro, cada um com uma
+      etiqueta "teste". Um carimbo "SIMULADO" aparece sobre o campo de horário.
+    narration: "Uma parte ainda é simulada. A equipe cadastrou os quatro pontos para teste, e os horários não vêm da prefeitura. Por isso, essas telas levam a marca de simulado."
+    animation: "Etiquetas presas aos pinos entram uma por uma; carimbo com mola no quadro 200."
+    on_screen_text: ["SIMULADO"]
+    music: { track: "[P8]", volume: 0.12, duck: true }
+    sfx: []
+    transition_to_next: cross-dissolve
+    pending: [P5]
+
+  # ── Bloco 4 · 2:50–3:40 · Resultado observado ou a medir ───────────────
+  - id: s17-resultado
+    block: 4-resultado
+    start: "2:50"
+    duration: "12s"
+    frames: 360
+    visual: >-
+      [P3] Se não houve teste: prancheta com duas linhas em branco que se
+      preenchem na cena seguinte. Se houve teste: o resultado real, com a fonte.
+    narration: "[P3 — confirmar] Ainda não testamos o EcoColeta com moradores. Antes de mudar qualquer coisa, definimos o que vamos medir."
+    animation: "Prancheta entra de baixo com mola; linhas desenhadas pelo traço."
+    on_screen_text: []
+    music: { track: "[P8]", volume: 0.15, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: [P3]
+
+  - id: s18-o-que-medir
+    block: 4-resultado
+    start: "3:02"
+    duration: "12s"
+    frames: 360
+    visual: >-
+      A prancheta ganha duas linhas: um cronômetro ao lado de "tempo para achar o
+      horário do seu ponto" e um calendário ao lado de "acertou o dia da coleta?".
+      Nenhum número.
+    narration: "Uma é quanto tempo a pessoa leva para achar o horário da sua rua. A outra é se ela acerta o dia da coleta sem perguntar a ninguém."
+    animation: "Cada linha entra quando a voz começa a frase correspondente."
+    on_screen_text: ["tempo para achar o horário", "acertou o dia da coleta?"]
+    music: { track: "[P8]", volume: 0.15, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: [P3]
+
+  - id: s19-melhoria
+    block: 4-resultado
+    start: "3:14"
+    duration: "13s"
+    frames: 390
+    visual: "[P4] Animação da melhoria escolhida sobre o mapa da s06."
+    narration: "[P4 — SUBSTITUIR: até vinte e nove palavras. A próxima melhoria é… e o que muda para o morador]"
+    animation: "Depende de P4."
+    on_screen_text: []
+    music: { track: "[P8]", volume: 0.15, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: [P4]
+
+  - id: s20-por-que
+    block: 4-resultado
+    start: "3:27"
+    duration: "13s"
+    frames: 390
+    visual: "[P4] Comparação antes/depois da melhoria, no mesmo enquadramento."
+    narration: "[P4 — SUBSTITUIR: até vinte e nove palavras. Escolhemos essa porque… e a razão, ligada às medidas da s18]"
+    animation: "Depende de P4."
+    on_screen_text: []
+    music: { track: "[P8]", volume: 0.15, duck: true }
+    sfx: []
+    transition_to_next: cross-dissolve
+    pending: [P4]
+
+  # ── Bloco 5 · 3:40–4:00 · Nome, convite e créditos ─────────────────────
+  - id: s21-convite
+    block: 5-encerramento
+    start: "3:40"
+    duration: "10s"
+    frames: 300
+    visual: >-
+      Fundo verde-escuro da s05, pino e nome "EcoColeta Belém" no centro, endereço
+      do repositório no GitHub logo abaixo.
+    narration: "O código do EcoColeta Belém está no GitHub. Teste e conte para a gente o que faltou no seu bairro."
+    animation: "Pino repete a queda da s05, mais curta; endereço aparece no quadro 60."
+    on_screen_text: ["EcoColeta Belém", "[P9 — endereço do repositório]"]
+    music: { track: "[P8]", volume: 0.3, duck: true }
+    sfx: []
+    transition_to_next: hard-cut
+    pending: [P9]
+
+  - id: s22-creditos
+    block: 5-encerramento
+    start: "3:50"
+    duration: "10s"
+    frames: 300
+    visual: >-
+      Créditos em duas colunas: equipe (P6) à esquerda; disciplina, professor,
+      voz (P7), música (P8) e "Uso de IA: ver declaração no repositório" à direita.
+    narration: "Projeto da disciplina Sistemas Multimídia, da UNAMA, com o professor Rodrigo Medeiros Costa."
+    animation: "Linhas sobem devagar; música termina com fade de 2 s junto do último quadro."
+    on_screen_text: ["[P6 — nomes da equipe]", "Sistemas Multimídia · UNAMA", "Prof. Rodrigo Medeiros Costa", "Voz: [P7]", "Música: [P8]", "Uso de IA: declaração no repositório"]
+    music: { track: "[P8]", volume: 0.3, duck: true }
+    sfx: []
+    transition_to_next: none
+    pending: [P6, P7, P8]

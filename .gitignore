@@ -1,0 +1,18 @@
+# Ambientes e dependências
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Banco local: guarda contas e senhas (hash) da equipe. Os pontos de teste ficam
+# em backend/api/fixtures/pontos_coleta.json.
+backend/db.sqlite3
+
+# Saída de compilação do vídeo (vários GB) e rascunhos
+pitch-video/target/
+pitch-video/frames/
+pitch-video/renders/rascunho-*.mp4
+
+# Configuração local do Claude Code
+.claude/settings.local.json
+backend/db.sqlite3.pontos

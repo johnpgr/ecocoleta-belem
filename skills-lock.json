@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "nem-parece-ia": {
+      "source": "1marcelserrano/nem-parece-ia",
+      "commit": "ed57fc0ff5ff2558bbf2853105f5767894e988bf",
+      "sourceType": "github",
+      "skillPath": "skills/nem-parece-ia/SKILL.md",
+      "computedHash": "08655c7429a89379c4276ccbb46773b79f9ab6934a1cf0dcc5fba3bf57abcdb0"
+    }
+  }
+}
