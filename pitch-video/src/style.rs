@@ -17,6 +17,12 @@ pub const PAPER: &str = "#f3f4f6";
 pub const INK: &str = "#1f2937";
 pub const MUTED: &str = "#4b5563";
 
+/// The scenes that tell the problem: a white just off towards cool grey, and the street
+/// map printed under the subject in two cool greys.
+pub const PAPER_COOL: &str = "#f6f7f8";
+pub const MAP_MINOR: &str = "#d4d8dd";
+pub const MAP_MAJOR: &str = "#9ca3ab";
+
 pub const GREEN_100: &str = "#dcfce7";
 pub const GREEN_200: &str = "#bbf7d0";
 pub const GREEN_500: &str = "#22c55e";
@@ -30,10 +36,6 @@ pub const BIN_PAPER: &str = "#2563eb";
 pub const BIN_GLASS: &str = "#16a34a";
 pub const BIN_METAL: &str = "#eab308";
 pub const BIN_PLASTIC: &str = "#dc2626";
-
-pub const SUN: &str = "#fbbf24";
-pub const WINDOW_OFF: &str = "#374151";
-pub const WINDOW_ON: &str = "#fde68a";
 
 /// "Simulado" labels: amber, so they never read as part of the app's green UI.
 pub const SIMULATED_FILL: &str = "#fffbeb";
@@ -62,6 +64,11 @@ pub static SPRING_SOFT: LazyLock<AnimationRuntime> = LazyLock::new(|| {
 pub static SPRING_SNAPPY: LazyLock<AnimationRuntime> = LazyLock::new(|| {
     AnimationRuntime::new(3.0, &Easing::Spring { mass: 1.0, stiffness: 300.0, damping: 26.0 })
 });
+/// When a `SPRING_SNAPPY` drop first reaches its target (solved from the spring's
+/// mass, stiffness and damping): the moment an object lands, for its sound.
+pub const SNAPPY_LANDING: f32 = 0.21;
+/// `EASE_IN` lasts 0.3 s, so a fall that uses it lands 0.3 s after it starts.
+pub const EASE_IN_LANDING: f32 = 0.3;
 
 pub fn tween(frame: &Frame, runtime: &AnimationRuntime, start: f32, from: f32, to: f32) -> f32 {
     frame.animate_runtime(AnimateRuntimeInput { on_second: start, from, to, animation_runtime: runtime })

@@ -1,0 +1,6 @@
+{
+ "text": "One clear mechanical clock tick, like the second hand of a wall clock, close microphone. Close, dry, isolated, no music, no reverb tail, starts immediately.",
+ "duration_seconds": 1.0,
+ "prompt_influence": 0.6,
+ "model_id": "eleven_text_to_sound_v3"
+}

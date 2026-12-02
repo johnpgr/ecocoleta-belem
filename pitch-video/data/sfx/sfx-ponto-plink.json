@@ -1,0 +1,6 @@
+{
+ "text": "A tiny soft plink, like a small droplet or a marimba tap on a high note. Very short and quiet. Close, dry, isolated, no music, no reverb tail, starts immediately.",
+ "duration_seconds": 0.5,
+ "prompt_influence": 0.6,
+ "model_id": "eleven_text_to_sound_v3"
+}

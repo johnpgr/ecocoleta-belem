@@ -1,0 +1,6 @@
+{
+ "text": "A small electric garbage truck passing by at low speed: soft electric hum and tyres on asphalt, approaching and leaving. No horn, no voices.",
+ "duration_seconds": 2.0,
+ "prompt_influence": 0.6,
+ "model_id": "eleven_text_to_sound_v3"
+}

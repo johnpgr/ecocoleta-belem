@@ -1,0 +1,6 @@
+{
+ "text": "A soft, friendly user interface pop, like a small card appearing. Gentle, rounded, not cartoonish. Close, dry, isolated, no music, no reverb tail, starts immediately.",
+ "duration_seconds": 0.5,
+ "prompt_influence": 0.6,
+ "model_id": "eleven_text_to_sound_v3"
+}

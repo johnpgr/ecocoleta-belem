@@ -8,10 +8,16 @@ __pycache__/
 # em backend/api/fixtures/pontos_coleta.json.
 backend/db.sqlite3
 
-# Saída de compilação do vídeo (vários GB) e rascunhos
+# Saída de compilação do vídeo (vários GB) e rascunhos. O vídeo entregue fica em video/.
 pitch-video/target/
 pitch-video/frames/
-pitch-video/renders/rascunho-*.mp4
+pitch-video/renders/
+renders/
+
+# Gravação de tela: a conta de teste (com senha) e os arquivos brutos do Playwright.
+# record_demo.py lê a conta de pitch-video/capture/usuario-teste.json.
+pitch-video/capture/usuario-teste.json
+pitch-video/data/capture/raw/
 
 # Configuração local do Claude Code
 .claude/settings.local.json

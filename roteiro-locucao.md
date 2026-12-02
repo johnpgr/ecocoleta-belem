@@ -4,10 +4,8 @@ Pitch da 2ª avaliação de **Sistemas Multimídia** (UNAMA), prof. Rodrigo Mede
 
 | Item | Valor |
 |---|---|
-| Versão | 1.1 — rascunho com revisão completa nem-parece-ia, 01/12/2026 |
-| Duração planejada | 4:00 (7.200 quadros a 30 fps) |
-| Palavras escritas | 392, mais cerca de 86 nas pendências P1, P4 e P11, total de cerca de 478 |
-| Tempo de fala estimado | cerca de 3:11 a 150 palavras por minuto. Os 49 s restantes são pausas: o respiro antes do nome, os cliques da demonstração e os créditos |
+| Versão | 1.3 — 01/12/2026: gravações de tela reais nas cenas s09 a s14 e nomes da equipe nos créditos |
+| Duração atual | 3:19,9 (5.997 quadros a 30 fps). Todas as cenas têm voz; o tempo de cada cena está em `storyboard.yaml` |
 | Fonte das cenas | `storyboard.yaml` (detalhe de imagem e animação) e `storyboard.md` (tabela) |
 
 Nada neste roteiro é número, resultado ou depoimento inventado. Onde falta informação, o texto traz uma marca `[Pn]`, explicada na seção [Pendências](#pendências).
@@ -32,11 +30,6 @@ Nada neste roteiro é número, resultado ou depoimento inventado. Onde falta inf
 | Escrita | Falar |
 |---|---|
 | EcoColeta | é-co-co-LÉ-ta |
-| React | ri-ÉKT |
-| Leaflet | LÍF-let |
-| API | a-pê-Í |
-| Django | DJÂN-gou (o "D" é mudo no nome original, mas "djângo" é o uso comum no Brasil) |
-| JWT | jota-dáblio-TÊ |
 | UNAMA | u-NÁ-ma |
 
 ### Marcas usadas abaixo
@@ -65,7 +58,8 @@ Com pilha, lâmpada e óleo de cozinha, a dúvida aumenta. [pausa]
 Onde entregar isso sem jogar no lixo comum?
 
 **s04 · 0:30 · 10 s** (o fato real, contado de modo simples)
-[P1 + P2 — SUBSTITUIR: uma ou duas frases, até vinte e duas palavras, sobre o que aconteceu com a equipe e quem mais passa por isso]
+A nossa equipe já passou pelas duas situações. [pausa]
+E quem mora em Belém passa por isso toda semana.
 
 ### Bloco 2 · 0:40–1:20 · Nome do projeto e animação da proposta
 
@@ -111,12 +105,7 @@ Pilha e óleo usado **não** vão para o lixo comum. A tela diz onde entregar.
 
 **s14 · 2:14 · 12 s** (honesto sobre o limite)
 O morador pode criar uma conta e entrar com usuário e senha. [pausa]
-O login usa token JWT, mas ainda não libera função extra.
-
-**s15 · 2:26 · 12 s** (o que aprendemos, sem jargão a mais)
-No código, o React monta o mapa com a biblioteca Leaflet. [pausa]
-Os dados vêm de uma API em Django.
-[P11 — até seis palavras sobre o conhecimento do curso]
+Por enquanto, o login não libera nenhuma função extra.
 
 **s16 · 2:38 · 12 s** (transparência, tom firme)
 Uma parte ainda é simulada. [pausa]
@@ -125,7 +114,7 @@ Por isso, essas telas levam a marca de simulado.
 
 ### Bloco 4 · 2:50–3:40 · Resultado observado ou a medir
 
-**s17 · 2:50 · 12 s** [P3 — confirmar]
+**s17 · 2:50 · 12 s**
 Ainda não testamos o EcoColeta com moradores. [pausa]
 Antes de mudar qualquer coisa, definimos o que vamos medir.
 
@@ -134,10 +123,12 @@ Uma é quanto tempo a pessoa leva para achar o horário da sua rua. [pausa]
 A outra é se ela acerta o dia da coleta sem perguntar a ninguém.
 
 **s19 · 3:14 · 13 s**
-[P4 — SUBSTITUIR: até vinte e nove palavras. A próxima melhoria é… e o que muda para o morador]
+A próxima melhoria é trazer os **horários oficiais** da coleta. [pausa]
+Assim, o morador vê o horário real da sua rua, e não um exemplo.
 
 **s20 · 3:27 · 13 s**
-[P4 — SUBSTITUIR: até vinte e nove palavras. Escolhemos essa porque… e a razão, ligada às medidas da s18]
+Escolhemos essa porque as duas medidas dependem dela. [pausa]
+Sem o horário certo, ninguém acerta o dia da coleta, por mais rápido que encontre.
 
 ### Bloco 5 · 3:40–4:00 · Nome, convite e créditos
 
@@ -166,7 +157,7 @@ Feita com a skill instalada no projeto (`npx skills add`, commit `ed57fc0`, em `
 | Metáforas (teste de permissão) | "Por trás da tela" falha no critério 3: não é mais curta que o literal. | Trocada por "No código". |
 | Estruturas (frase periódica) | "Ele mostra, num mapa da cidade, onde ficam…" adiava o verbo principal. | "Ele mostra os pontos de coleta num mapa da cidade." |
 | Formatação | O negrito no roteiro marca só ênfase de leitura (seis pontos). Não há emoji nem lista de cabeçalho na fala. | Mantido: o negrito orienta quem grava e não entra no vídeo. |
-| Hermetismo | Termos técnicos (React, Leaflet, API, JWT) aparecem uma vez cada, com função explicada na mesma frase. | Mantido. |
+| Hermetismo | Na versão 1.1, React, Leaflet, API e JWT apareciam nas cenas s14 e s15. | Versão 1.2: a equipe tirou a apresentação técnica do vídeo; a s15 saiu e a s14 ficou sem o JWT. |
 | Teste "E daí?" | A s07 ("aprende a separar") leva à consequência da s08. A s18 leva às medidas que justificam a melhoria (s19 e s20). | Mantido. |
 
 ### Principais mudanças (versão 1 → 1.1)
@@ -224,7 +215,7 @@ O que ainda soa artificial é a falta de voz própria: o texto é limpo, mas qua
 | Números por extenso na fala | ✅ ("quatro pontos", "das seis ao meio-dia"). Os horários em algarismos ficam só na tela. |
 | Pausa antes do nome do projeto | ✅ s05 `[pausa longa]`, cerca de 0,8 s |
 | Ênfase no benefício principal | ✅ s08 **dia certo** / **lugar certo** |
-| Siglas com guia de pronúncia | ✅ JWT, API, UNAMA |
+| Siglas com guia de pronúncia | ✅ UNAMA |
 | Palavras por cena dentro do tempo (2,5 por segundo) | ✅ A s08 (30 palavras em 12 s) e a s16 (29 palavras em 12 s) estão no limite. Se a leitura ficar apertada, cortar a última frase da s16. |
 | Leitura em voz alta três vezes | ⬜ a equipe faz antes de gravar |
 
@@ -236,16 +227,16 @@ Cada pendência aponta as cenas que muda. Preencha a resposta e eu atualizo `sto
 
 | # | Pergunta | Cenas afetadas | Situação hoje | Resposta |
 |---|---|---|---|---|
-| P1 | Que situação real motivou a equipe a criar o app? | s01–s04 | O bloco 1 é uma hipótese baseada no que o código resolve. | |
-| P2 | Quem é o público? Moradores em geral, bairros específicos, estudantes, síndicos? | s04, s08, `meta.audience` | Indefinido. | |
-| P3 | Alguém já testou ou usou o app? Houve opinião, observação ou medida? | s17–s18 | Supõe que não houve teste e apresenta o que será medido. | |
-| P4 | Qual é a próxima melhoria e por quê? | s19–s20 | Em aberto. Opções que o código sugere: (a) horários oficiais da coleta, já que hoje são digitados à mão; (b) filtro por tipo de resíduo no mapa, já que hoje o tipo é texto livre na descrição; (c) moradores sugerirem pontos, já que hoje só o painel admin cadastra; (d) uma função para quem faz login (favoritar ponto, lembrete), já que hoje o login não libera nada. | |
-| P5 | Os dados são reais e conferidos? Isso inclui os horários dos quatro pontos e a aba Dicas: "Lei Municipal nº 9.413/2019", "Decreto nº 102.847/2020", multas de R$ 150 a R$ 500, os locais de entrega e os contatos da SESAN. | s06, s09–s13, s16 | Tudo marcado como SIMULADO ou "conteúdo fixo". Sem fonte, não mostrar a aba Legislação. Atenção: a tela Dicas abre nessa aba por padrão. | |
-| P6 | Nomes e papéis da equipe. | s22, `creditos.md` | Vazio. | |
-| P7 | Voz: gravação própria ou voz sintética (por exemplo, Piper, local e gratuito)? | s22, `ai-log.md`, todo o tempo do vídeo | Indefinido. A voz gravada define a duração final de cada cena. | |
-| P8 | Música de fundo e efeitos: a equipe tem uma faixa? Se não, posso buscar uma faixa CC0 (o download precisa de autorização). | todas as cenas, créditos | Indefinido. | |
-| P9 | Qual é o endereço do repositório no GitHub? A pasta atual não é um repositório git. | s21, entrega | Vazio. | Repositório criado em 01/12/2026: github.com/johnpgr/ecocoleta-belem (privado). Se continuar privado, o professor precisa ser adicionado como colaborador, e a fala da s21 ("Teste e conte para a gente") não vale para a turma. |
-| P10 | Gravação de tela: quem grava, em 1920×1080, com zoom do navegador em 100% e a ordem de cliques das cenas s09–s14? Qual usuário de teste aparece? | s09–s14 | Pendente. Neste PC o app não roda como está: o `.venv` é de Windows e o Node não está instalado. | |
-| P11 | Que conhecimento da disciplina Sistemas Multimídia o projeto aplica (imagem, mapa, interface, vídeo…)? | s15 | Só a parte técnica (React, Leaflet, Django) está no texto. | |
-| P12 | O rodapé do app diz "© 2024 Prefeitura Municipal de Belém" e "Sistema Municipal…". Vamos trocar por "Protótipo acadêmico — UNAMA" antes de gravar? | s09–s14 | Recomendo trocar: o vídeo não pode dar a entender que o app é oficial da prefeitura. | |
+| P1 | Que situação real motivou a equipe a criar o app? | s01–s04 | O bloco 1 é uma hipótese baseada no que o código resolve. | Respondido em 01/12/2026: as duas situações do rascunho (horário da coleta e descarte de pilha, lâmpada e óleo) aconteceram com a equipe. As cenas s01 a s03 ficam. Frase da s04, aprovada no mesmo dia: "A nossa equipe já passou pelas duas situações. E quem mora em Belém passa por isso toda semana." |
+| P2 | Quem é o público? Moradores em geral, bairros específicos, estudantes, síndicos? | s04, s08, `meta.audience` | Indefinido. | Respondido em 01/12/2026: moradores de Belém em geral. |
+| P3 | Alguém já testou ou usou o app? Houve opinião, observação ou medida? | s17–s18 | Supõe que não houve teste e apresenta o que será medido. | Respondido em 01/12/2026: ninguém testou ainda. As cenas s17 e s18 ficam como estão. |
+| P4 | Qual é a próxima melhoria e por quê? | s19–s20 | Em aberto. Opções que o código sugere: (a) horários oficiais da coleta, já que hoje são digitados à mão; (b) filtro por tipo de resíduo no mapa, já que hoje o tipo é texto livre na descrição; (c) moradores sugerirem pontos, já que hoje só o painel admin cadastra; (d) uma função para quem faz login (favoritar ponto, lembrete), já que hoje o login não libera nada. | Respondido em 01/12/2026: (a) horários oficiais da coleta. Texto das cenas s19 e s20 aprovado no mesmo dia. |
+| P5 | Os dados são reais e conferidos? Isso inclui os horários dos quatro pontos e a aba Dicas: "Lei Municipal nº 9.413/2019", "Decreto nº 102.847/2020", multas de R$ 150 a R$ 500, os locais de entrega e os contatos da SESAN. | s06, s09–s13, s16 | Tudo marcado como SIMULADO ou "conteúdo fixo". Sem fonte, não mostrar a aba Legislação. Atenção: a tela Dicas abre nessa aba por padrão. |Respondido em 01/12/2026: nenhum dado foi conferido. As telas mantêm a marca SIMULADO, e a aba Legislação não aparece no vídeo; a gravação troca de aba antes de mostrar a tela Dicas. |
+| P6 | Nomes e papéis da equipe. | s22, `creditos.md` | Vazio. | Respondido em 01/12/2026: João Paulo Greidinger dos Reis, Pamela Laise Santos da Silva e Igor Neves de Souza. Papéis não informados; os créditos mostram só os nomes. |
+| P7 | Voz: gravação própria ou voz sintética (por exemplo, Piper, local e gratuito)? | s22, `ai-log.md`, todo o tempo do vídeo | Indefinido. A voz gravada define a duração final de cada cena. | Respondido em 01/12/2026: voz sintética da ElevenLabs (voz Eric), ver `ai-log.md`. |
+| P8 | Música de fundo e efeitos: a equipe tem uma faixa? Se não, posso buscar uma faixa CC0 (o download precisa de autorização). | todas as cenas, créditos | Indefinido. | Respondido em 01/12/2026: efeitos da ElevenLabs e nenhuma música de fundo. |
+| P9 | Qual é o endereço do repositório no GitHub? A pasta atual não é um repositório git. | s21, entrega | Vazio. | Repositório criado em 01/12/2026: github.com/johnpgr/ecocoleta-belem (privado). Se continuar privado, o professor precisa ser adicionado como colaborador, e a fala da s21 ("Teste e conte para a gente") não vale para a turma. Decisão de 01/12/2026: a equipe deixa o repositório público antes da entrega, e a fala da s21 fica como está. |
+| P10 | Gravação de tela: quem grava, em 1920×1080, com zoom do navegador em 100% e a ordem de cliques das cenas s09–s14? Qual usuário de teste aparece? | s09–s14 | Pendente. Neste PC o app não roda como está: o `.venv` é de Windows e o Node não está instalado. | Resolvido em 01/12/2026: a IA gravou as seis cenas com Playwright (`pitch-video/capture/record_demo.py`), em 1920×1080 e zoom de 100 %, com o app rodando num banco de teste descartável. Os cliques seguem os tempos da narração. O usuário de teste é "morador.teste", e a senha aparece só como pontos. |
+| P11 | Que conhecimento da disciplina Sistemas Multimídia o projeto aplica (imagem, mapa, interface, vídeo…)? | s15 | Só a parte técnica (React, Leaflet, Django) está no texto. | Retirado em 01/12/2026: a equipe decidiu não apresentar a parte técnica no vídeo, e a cena s15 saiu. |
+| P12 | O rodapé do app diz "© 2024 Prefeitura Municipal de Belém" e "Sistema Municipal…". Vamos trocar por "Protótipo acadêmico — UNAMA" antes de gravar? | s09–s14 | Recomendo trocar: o vídeo não pode dar a entender que o app é oficial da prefeitura. |Respondido em 01/12/2026: o rodapé do app agora diz "Protótipo acadêmico da disciplina Sistemas Multimídia (UNAMA). Não é um serviço oficial da Prefeitura de Belém." e "Protótipo acadêmico — UNAMA, 2026." |
 | P13 | Quem da equipe revisou o texto gerado com IA, e o que mudou? | `ai-log.md` (declaração de IA) | Vazio. | |

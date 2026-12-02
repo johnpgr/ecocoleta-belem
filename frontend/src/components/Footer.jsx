@@ -10,7 +10,7 @@ const Footer = () => {
               </div>
               <h3 className="text-xl font-bold">EcoColeta Belém</h3>
             </div>
-            <p className="text-green-200 text-sm">Sistema Municipal de Coleta de Resíduos Sólidos da cidade de Belém do Pará.</p>
+            <p className="text-green-200 text-sm">Protótipo acadêmico da disciplina Sistemas Multimídia (UNAMA). Não é um serviço oficial da Prefeitura de Belém.</p>
           </div>
           <div>
             <h4 className="font-semibold mb-4">Contato</h4>
@@ -38,7 +38,7 @@ const Footer = () => {
           </div>
         </div>
         <div className="border-t border-green-700 mt-8 pt-8 text-center text-sm text-green-200">
-          <p>&copy; 2024 Prefeitura Municipal de Belém. Todos os direitos reservados.</p>
+          <p>Protótipo acadêmico — UNAMA, 2026.</p>
         </div>
       </div>
     </footer>
